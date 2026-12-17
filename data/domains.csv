@@ -1,0 +1,9 @@
+domain,n_queries,n_pages,positive_pairs,annotated_pairs
+energy,308,2225,1103,1103
+industrial,283,5244,1614,1613
+finance_en,309,2942,1461,1461
+finance_fr,320,2384,1468,1468
+computer_science,215,1360,1049,1049
+hr,318,1110,1731,1728
+pharmaceuticals,364,2313,1732,1731
+physics,302,1674,2178,2178

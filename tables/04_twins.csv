@@ -1,0 +1,9 @@
+model,task,view,pairs,correct,same_page,both_wrong
+nemotron4,bars,explicit,96,5,81,10
+nemotron4,bars,graphic,96,20,56,20
+nemotron4,route,explicit,96,40,56,0
+nemotron4,route,graphic,96,6,87,3
+pplx06,bars,explicit,96,5,83,8
+pplx06,bars,graphic,96,7,78,11
+pplx06,route,explicit,96,39,50,7
+pplx06,route,graphic,96,10,86,0

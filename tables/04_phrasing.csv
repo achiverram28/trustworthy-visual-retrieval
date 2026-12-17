@@ -1,0 +1,17 @@
+model,task,view,phrasing,pairs,correct,same_page,both_wrong
+nemotron4,bars,explicit,0,48,2,45,1
+nemotron4,bars,explicit,1,48,3,36,9
+nemotron4,bars,graphic,0,48,17,28,3
+nemotron4,bars,graphic,1,48,3,28,17
+nemotron4,route,explicit,0,48,1,47,0
+nemotron4,route,explicit,1,48,39,9,0
+nemotron4,route,graphic,0,48,4,42,2
+nemotron4,route,graphic,1,48,2,45,1
+pplx06,bars,explicit,0,48,5,37,6
+pplx06,bars,explicit,1,48,0,46,2
+pplx06,bars,graphic,0,48,6,36,6
+pplx06,bars,graphic,1,48,1,42,5
+pplx06,route,explicit,0,48,30,18,0
+pplx06,route,explicit,1,48,9,32,7
+pplx06,route,graphic,0,48,4,44,0
+pplx06,route,graphic,1,48,6,42,0
